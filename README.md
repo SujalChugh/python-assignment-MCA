@@ -1,0 +1,1 @@
+The Contact Book Management System is a Python-based application designed to store, manage, and organize contact information using CSV (Comma Separated Values) and JSON (JavaScript Object Notation) file handling. The project demonstrates practical implementation of file operations, data persistence, and error handling—all essential concepts in Python programming.
